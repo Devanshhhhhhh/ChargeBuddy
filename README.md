@@ -1,3 +1,5 @@
+# NOT FINISHED
+
 # ChargeBuddy - Smart EV Charging & Loyalty Platform
 
 A complete, production-ready full-stack web application for EV charging discovery, rewards, and station management.
